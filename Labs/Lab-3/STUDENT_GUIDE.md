@@ -4,6 +4,8 @@ This guide walks you through running the class pentest reporting tool (a customi
 PeTeReport) inside your Kali VM, and setting up the customer, product and report you
 will use for the final exam.
 
+**Join the discord server for help: [https://discord.gg/GVy8yCbGf](https://discord.gg/GVy8yCbGf)**
+
 **Before you start**
 
 - Kali Linux VM, amd64 (Intel/AMD) or arm64 (Apple Silicon) both work.
