@@ -229,6 +229,15 @@ Markdown and more) from the report's page.
 
 ---
 
+## **Part 8: Submit Sample Template Report so I know it is working for you!**
+
+1. Open **Reports → All Reports**
+2. Click **View**
+3. Click top right **PDF** and select **Template > default**.
+4. Submit the generated **PDF** for this assignment
+
+---
+
 ## Everyday commands
 
 Run these from inside the `~/PenTestReport` folder.
