@@ -1,4 +1,4 @@
-# CPEG-671 PenTest Report: Student Setup Guide (Kali VM)
+# Lab 3 - CPEG-671 PenTest Report: Student Setup Guide (Kali VM)
 
 This guide walks you through running the class pentest reporting tool (a customized
 PeTeReport) inside your Kali VM, and setting up the customer, product and report you

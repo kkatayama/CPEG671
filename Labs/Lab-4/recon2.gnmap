@@ -1,0 +1,16 @@
+# Nmap 7.99 scan initiated Thu Dec 10 11:35:05 2026 as: nmap -sV --open --dns-servers 10.8.0.1 -p 80,631,3306,5678,7860,8080,9000,9001 -oA recon2 10.8.1.0/27
+Host: 10.8.1.10 (apache.cpeg.lab)	Status: Up
+Host: 10.8.1.10 (apache.cpeg.lab)	Ports: 80/open/tcp//http//Apache httpd 2.4.49 ((Unix))/	Ignored State: filtered (7)
+Host: 10.8.1.11 (langflow.cpeg.lab)	Status: Up
+Host: 10.8.1.11 (langflow.cpeg.lab)	Ports: 7860/open/tcp//http//Uvicorn/	Ignored State: filtered (7)
+Host: 10.8.1.12 (phpmyadmin.cpeg.lab)	Status: Up
+Host: 10.8.1.12 (phpmyadmin.cpeg.lab)	Ports: 80/open/tcp//http//Apache httpd 2.4.25 ((Debian))/	Ignored State: filtered (7)
+Host: 10.8.1.14 (cups.cpeg.lab)	Status: Up
+Host: 10.8.1.14 (cups.cpeg.lab)	Ports: 631/open/tcp//ipp//CUPS 2.4/	Ignored State: filtered (7)
+Host: 10.8.1.15 (minio.cpeg.lab)	Status: Up
+Host: 10.8.1.15 (minio.cpeg.lab)	Ports: 9000/open/tcp//http//MinIO S3-compatible object store/, 9001/open/tcp//http//MinIO Console/	Ignored State: filtered (6)
+Host: 10.8.1.18 (n8n.cpeg.lab)	Status: Up
+Host: 10.8.1.18 (n8n.cpeg.lab)	Ports: 5678/open/tcp//rrac?///	Ignored State: filtered (7)
+Host: 10.8.1.19 ()	Status: Up
+Host: 10.8.1.19 ()	Ports: 8080/open/tcp//http-proxy///	Ignored State: filtered (7)
+# Nmap done at Thu Dec 10 11:36:42 2026 -- 32 IP addresses (10 hosts up) scanned in 97.95 seconds

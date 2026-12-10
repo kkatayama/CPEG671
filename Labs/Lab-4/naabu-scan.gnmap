@@ -1,0 +1,9 @@
+# Naabu 2.8.0 scan initiated Thu Dec 10 03:02:09 2026
+Host: 10.8.1.10 (10.8.1.10)	Ports: 80/open/tcp//http//Apache httpd 2.4.25/
+Host: 10.8.1.11 (10.8.1.11)	Ports: 7860/open/tcp//http//Uvicorn/
+Host: 10.8.1.12 (10.8.1.12)	Ports: 80/open/tcp//http//Apache httpd 2.4.25/
+Host: 10.8.1.14 (10.8.1.14)	Ports: 631/open/tcp//ipp//CUPS 2.4/
+Host: 10.8.1.15 (10.8.1.15)	Ports: 9000/open/tcp//http//MinIO S3-compatible object store/, 9001/open/tcp//http//MinIO Console/
+Host: 10.8.1.18 (10.8.1.18)	Ports: 5678/open/tcp/////
+Host: 10.8.1.19 (10.8.1.19)	Ports: 8080/open/tcp/////
+# Naabu done at Thu Dec 10 03:02:46 2026 -- 7 IP addresses (7 hosts up) scanned

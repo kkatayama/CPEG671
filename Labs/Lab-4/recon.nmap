@@ -1,0 +1,199 @@
+# Nmap 7.99 scan initiated Thu Dec 10 11:27:18 2026 as: nmap -sV -R --dns-servers 10.8.0.1 -p 80,8080,631,3306,5678,7860,9000,9001 -oA recon 10.8.1.0/27
+Nmap scan report for apache.cpeg.lab (10.8.1.10)
+Host is up (0.0082s latency).
+
+PORT     STATE    SERVICE    VERSION
+80/tcp   open     http       Apache httpd 2.4.49 ((Unix))
+631/tcp  filtered ipp
+3306/tcp filtered mysql
+5678/tcp filtered rrac
+7860/tcp filtered unknown
+8080/tcp filtered http-proxy
+9000/tcp filtered cslistener
+9001/tcp filtered tor-orport
+
+Nmap scan report for langflow.cpeg.lab (10.8.1.11)
+Host is up (0.0093s latency).
+
+PORT     STATE    SERVICE    VERSION
+80/tcp   filtered http
+631/tcp  filtered ipp
+3306/tcp filtered mysql
+5678/tcp filtered rrac
+7860/tcp open     http       Uvicorn
+8080/tcp filtered http-proxy
+9000/tcp filtered cslistener
+9001/tcp filtered tor-orport
+
+Nmap scan report for phpmyadmin.cpeg.lab (10.8.1.12)
+Host is up (0.0090s latency).
+
+PORT     STATE    SERVICE    VERSION
+80/tcp   open     http       Apache httpd 2.4.25 ((Debian))
+631/tcp  filtered ipp
+3306/tcp filtered mysql
+5678/tcp filtered rrac
+7860/tcp filtered unknown
+8080/tcp filtered http-proxy
+9000/tcp filtered cslistener
+9001/tcp filtered tor-orport
+
+Nmap scan report for mysql.cpeg.lab (10.8.1.13)
+Host is up (0.0079s latency).
+
+PORT     STATE    SERVICE    VERSION
+80/tcp   filtered http
+631/tcp  filtered ipp
+3306/tcp filtered mysql
+5678/tcp filtered rrac
+7860/tcp filtered unknown
+8080/tcp filtered http-proxy
+9000/tcp filtered cslistener
+9001/tcp filtered tor-orport
+
+Nmap scan report for cups.cpeg.lab (10.8.1.14)
+Host is up (0.0084s latency).
+
+PORT     STATE    SERVICE    VERSION
+80/tcp   filtered http
+631/tcp  open     ipp        CUPS 2.4
+3306/tcp filtered mysql
+5678/tcp filtered rrac
+7860/tcp filtered unknown
+8080/tcp filtered http-proxy
+9000/tcp filtered cslistener
+9001/tcp filtered tor-orport
+
+Nmap scan report for minio.cpeg.lab (10.8.1.15)
+Host is up (0.0086s latency).
+
+PORT     STATE    SERVICE    VERSION
+80/tcp   filtered http
+631/tcp  filtered ipp
+3306/tcp filtered mysql
+5678/tcp filtered rrac
+7860/tcp filtered unknown
+8080/tcp filtered http-proxy
+9000/tcp open     http       MinIO S3-compatible object store
+9001/tcp open     http       MinIO Console
+
+Nmap scan report for minio-node1.cpeg.lab (10.8.1.16)
+Host is up (0.0089s latency).
+
+PORT     STATE    SERVICE    VERSION
+80/tcp   filtered http
+631/tcp  filtered ipp
+3306/tcp filtered mysql
+5678/tcp filtered rrac
+7860/tcp filtered unknown
+8080/tcp filtered http-proxy
+9000/tcp filtered cslistener
+9001/tcp filtered tor-orport
+
+Nmap scan report for minio-node2.cpeg.lab (10.8.1.17)
+Host is up (0.0089s latency).
+
+PORT     STATE    SERVICE    VERSION
+80/tcp   filtered http
+631/tcp  filtered ipp
+3306/tcp filtered mysql
+5678/tcp filtered rrac
+7860/tcp filtered unknown
+8080/tcp filtered http-proxy
+9000/tcp filtered cslistener
+9001/tcp filtered tor-orport
+
+Nmap scan report for n8n.cpeg.lab (10.8.1.18)
+Host is up (0.0090s latency).
+
+PORT     STATE    SERVICE    VERSION
+80/tcp   filtered http
+631/tcp  filtered ipp
+3306/tcp filtered mysql
+5678/tcp open     rrac?
+7860/tcp filtered unknown
+8080/tcp filtered http-proxy
+9000/tcp filtered cslistener
+9001/tcp filtered tor-orport
+1 service unrecognized despite returning data. If you know the service/version, please submit the following fingerprint at https://nmap.org/cgi-bin/submit.cgi?new-service :
+SF-Port5678-TCP:V=7.99%I=7%D=12/10%Time=6B1AD2F5%P=arm-apple-darwin25.3.0%
+SF:r(GetRequest,821,"HTTP/1\.1\x20200\x20OK\r\nAccept-Ranges:\x20bytes\r\n
+SF:Cache-Control:\x20public,\x20max-age=0\r\nLast-Modified:\x20Tue,\x2001\
+SF:x20Dec\x202026\x2019:04:40\x20GMT\r\nETag:\x20W/\"700-1a232feabe4\"\r\n
+SF:Content-Type:\x20text/html;\x20charset=UTF-8\r\nContent-Length:\x201792
+SF:\r\nVary:\x20Accept-Encoding\r\nDate:\x20Thu,\x2010\x20Dec\x202026\x201
+SF:6:48:30\x20GMT\r\nConnection:\x20close\r\n\r\n<!DOCTYPE\x20html>\n<html
+SF:\x20lang=\"en\">\n\t<head>\n\t\t<meta\x20charset=\"utf-8\"\x20/>\n\t\t<
+SF:meta\x20http-equiv=\"X-UA-Compatible\"\x20content=\"IE=edge\"\x20/>\n\t
+SF:\t<meta\x20name=\"viewport\"\x20content=\"width=device-width,initial-sc
+SF:ale=1\.0\"\x20/>\n\t\t<link\x20rel=\"icon\"\x20href=\"/favicon\.ico\"\x
+SF:20/>\n\t\t<script\x20type=\"text/javascript\">\n\t\t\twindow\.BASE_PATH
+SF:\x20=\x20'/';\n\t\t\twindow\.REST_ENDPOINT\x20=\x20'rest';\n\t\t</scrip
+SF:t>\n\t\t<script\x20src=\"/rest/sentry\.js\"></script>\n\t\t<script>!fun
+SF:ction\(t,e\){var\x20o,n,p,r;e\.__SV\|\|\(window\.posthog=e,e\._i=\[\],e
+SF:\.init=function\(i,s,a\){function\x20g\(t,e\){var\x20o=e\.split\(\"\.\"
+SF:\);2==o\.length&&\(t=t\[o\[0\]\],e=o\[1\]\),t\[e\]=function\(\){t\.push
+SF:\(\[e\]\.concat\(Array\.prototype\.slice\.cal")%r(HTTPOptions,53,"HTTP/
+SF:1\.1\x20204\x20No\x20Content\r\nDate:\x20Thu,\x2010\x20Dec\x202026\x201
+SF:6:48:30\x20GMT\r\nConnection:\x20close\r\n\r\n")%r(RTSPRequest,53,"HTTP
+SF:/1\.1\x20204\x20No\x20Content\r\nDate:\x20Thu,\x2010\x20Dec\x202026\x20
+SF:16:48:30\x20GMT\r\nConnection:\x20close\r\n\r\n")%r(RPCCheck,2F,"HTTP/1
+SF:\.1\x20400\x20Bad\x20Request\r\nConnection:\x20close\r\n\r\n")%r(DNSVer
+SF:sionBindReqTCP,2F,"HTTP/1\.1\x20400\x20Bad\x20Request\r\nConnection:\x2
+SF:0close\r\n\r\n")%r(DNSStatusRequestTCP,2F,"HTTP/1\.1\x20400\x20Bad\x20R
+SF:equest\r\nConnection:\x20close\r\n\r\n")%r(Help,2F,"HTTP/1\.1\x20400\x2
+SF:0Bad\x20Request\r\nConnection:\x20close\r\n\r\n")%r(SSLSessionReq,2F,"H
+SF:TTP/1\.1\x20400\x20Bad\x20Request\r\nConnection:\x20close\r\n\r\n")%r(T
+SF:erminalServerCookie,2F,"HTTP/1\.1\x20400\x20Bad\x20Request\r\nConnectio
+SF:n:\x20close\r\n\r\n")%r(TLSSessionReq,2F,"HTTP/1\.1\x20400\x20Bad\x20Re
+SF:quest\r\nConnection:\x20close\r\n\r\n");
+
+Nmap scan report for 10.8.1.19
+Host is up (0.0090s latency).
+
+PORT     STATE    SERVICE    VERSION
+80/tcp   filtered http
+631/tcp  filtered ipp
+3306/tcp filtered mysql
+5678/tcp filtered rrac
+7860/tcp filtered unknown
+8080/tcp open     http-proxy
+9000/tcp filtered cslistener
+9001/tcp filtered tor-orport
+1 service unrecognized despite returning data. If you know the service/version, please submit the following fingerprint at https://nmap.org/cgi-bin/submit.cgi?new-service :
+SF-Port8080-TCP:V=7.99%I=7%D=12/10%Time=6B1AD2F0%P=arm-apple-darwin25.3.0%
+SF:r(GetRequest,E8,"HTTP/1\.1\x20200\x20OK\r\nDate:\x20Thu,\x2010\x20Dec\x
+SF:202026\x2016:48:25\x20GMT\r\nConnection:\x20close\r\nContent-type:\x20t
+SF:ext/html\r\nAccept-Ranges:\x20bytes\r\nLast-Modified:\x20Wed,\x2009\x20
+SF:Dec\x202026\x2008:11:48\x20GMT\r\nETag:\x20\"6b190d44-17\"\r\nContent-L
+SF:ength:\x2023\r\n\r\nCPEG\x20CUPS\x20proof\x20viewer\n")%r(HTTPOptions,1
+SF:00,"HTTP/1\.1\x20501\x20Not\x20Implemented\r\nDate:\x20Thu,\x2010\x20De
+SF:c\x202026\x2016:48:25\x20GMT\r\nConnection:\x20close\r\nContent-type:\x
+SF:20text/html\r\n\r\n<HTML><HEAD><TITLE>501\x20Not\x20Implemented</TITLE>
+SF:</HEAD>\n<BODY><H1>501\x20Not\x20Implemented</H1>\nThe\x20requested\x20
+SF:method\x20is\x20not\x20recognized\n</BODY></HTML>\n")%r(RTSPRequest,E0,
+SF:"HTTP/1\.1\x20400\x20Bad\x20Request\r\nDate:\x20Thu,\x2010\x20Dec\x2020
+SF:26\x2016:48:25\x20GMT\r\nConnection:\x20close\r\nContent-type:\x20text/
+SF:html\r\n\r\n<HTML><HEAD><TITLE>400\x20Bad\x20Request</TITLE></HEAD>\n<B
+SF:ODY><H1>400\x20Bad\x20Request</H1>\nUnsupported\x20method\n</BODY></HTM
+SF:L>\n")%r(FourOhFourRequest,E7,"HTTP/1\.1\x20404\x20Not\x20Found\r\nDate
+SF::\x20Thu,\x2010\x20Dec\x202026\x2016:48:25\x20GMT\r\nConnection:\x20clo
+SF:se\r\nContent-type:\x20text/html\r\n\r\n<HTML><HEAD><TITLE>404\x20Not\x
+SF:20Found</TITLE></HEAD>\n<BODY><H1>404\x20Not\x20Found</H1>\nThe\x20requ
+SF:ested\x20URL\x20was\x20not\x20found\n</BODY></HTML>\n")%r(Socks5,E0,"HT
+SF:TP/1\.1\x20400\x20Bad\x20Request\r\nDate:\x20Thu,\x2010\x20Dec\x202026\
+SF:x2016:48:25\x20GMT\r\nConnection:\x20close\r\nContent-type:\x20text/htm
+SF:l\r\n\r\n<HTML><HEAD><TITLE>400\x20Bad\x20Request</TITLE></HEAD>\n<BODY
+SF:><H1>400\x20Bad\x20Request</H1>\nUnsupported\x20method\n</BODY></HTML>\
+SF:n")%r(Help,E0,"HTTP/1\.1\x20400\x20Bad\x20Request\r\nDate:\x20Thu,\x201
+SF:0\x20Dec\x202026\x2016:48:45\x20GMT\r\nConnection:\x20close\r\nContent-
+SF:type:\x20text/html\r\n\r\n<HTML><HEAD><TITLE>400\x20Bad\x20Request</TIT
+SF:LE></HEAD>\n<BODY><H1>400\x20Bad\x20Request</H1>\nUnsupported\x20method
+SF:\n</BODY></HTML>\n")%r(SSLSessionReq,E0,"HTTP/1\.1\x20400\x20Bad\x20Req
+SF:uest\r\nDate:\x20Thu,\x2010\x20Dec\x202026\x2016:48:45\x20GMT\r\nConnec
+SF:tion:\x20close\r\nContent-type:\x20text/html\r\n\r\n<HTML><HEAD><TITLE>
+SF:400\x20Bad\x20Request</TITLE></HEAD>\n<BODY><H1>400\x20Bad\x20Request</
+SF:H1>\nUnsupported\x20method\n</BODY></HTML>\n");
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Thu Dec 10 11:28:55 2026 -- 32 IP addresses (10 hosts up) scanned in 97.08 seconds

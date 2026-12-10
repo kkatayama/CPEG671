@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///opt/homebrew/bin/../share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.99 scan initiated Thu Dec 10 11:35:05 2026 as: nmap -sV -&#45;open -&#45;dns-servers 10.8.0.1 -p 80,631,3306,5678,7860,8080,9000,9001 -oA recon2 10.8.1.0/27 -->
+<nmaprun scanner="nmap" args="nmap -sV -&#45;open -&#45;dns-servers 10.8.0.1 -p 80,631,3306,5678,7860,8080,9000,9001 -oA recon2 10.8.1.0/27" start="1796920505" startstr="Thu Dec 10 11:35:05 2026" version="7.99" xmloutputversion="1.05">
+<scaninfo type="syn" protocol="tcp" numservices="8" services="80,631,3306,5678,7860,8080,9000-9001"/>
+<verbose level="0"/>
+<debugging level="0"/>
+<hosthint><status state="up" reason="unknown-response" reason_ttl="0"/>
+<address addr="10.8.1.10" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+</hosthint>
+<hosthint><status state="up" reason="unknown-response" reason_ttl="0"/>
+<address addr="10.8.1.13" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+</hosthint>
+<hosthint><status state="up" reason="unknown-response" reason_ttl="0"/>
+<address addr="10.8.1.14" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+</hosthint>
+<hosthint><status state="up" reason="unknown-response" reason_ttl="0"/>
+<address addr="10.8.1.17" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+</hosthint>
+<hosthint><status state="up" reason="unknown-response" reason_ttl="0"/>
+<address addr="10.8.1.18" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+</hosthint>
+<hosthint><status state="up" reason="unknown-response" reason_ttl="0"/>
+<address addr="10.8.1.19" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+</hosthint>
+<hosthint><status state="up" reason="unknown-response" reason_ttl="0"/>
+<address addr="10.8.1.11" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+</hosthint>
+<hosthint><status state="up" reason="unknown-response" reason_ttl="0"/>
+<address addr="10.8.1.12" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+</hosthint>
+<hosthint><status state="up" reason="unknown-response" reason_ttl="0"/>
+<address addr="10.8.1.15" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+</hosthint>
+<hosthint><status state="up" reason="unknown-response" reason_ttl="0"/>
+<address addr="10.8.1.16" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+</hosthint>
+<host starttime="1796920507" endtime="1796920602"><status state="up" reason="echo-reply" reason_ttl="62"/>
+<address addr="10.8.1.10" addrtype="ipv4"/>
+<hostnames>
+<hostname name="apache.cpeg.lab" type="PTR"/>
+</hostnames>
+<ports><extraports state="filtered" count="7">
+<extrareasons reason="no-response" count="7" proto="tcp" ports="631,3306,5678,7860,8080,9000-9001"/>
+</extraports>
+<port protocol="tcp" portid="80"><state state="open" reason="syn-ack" reason_ttl="62"/><service name="http" product="Apache httpd" version="2.4.49" extrainfo="(Unix)" method="probed" conf="10"><cpe>cpe:/a:apache:http_server:2.4.49</cpe></service></port>
+</ports>
+<times srtt="103240" rttvar="124159" to="599876"/>
+</host>
+<host starttime="1796920507" endtime="1796920602"><status state="up" reason="echo-reply" reason_ttl="62"/>
+<address addr="10.8.1.11" addrtype="ipv4"/>
+<hostnames>
+<hostname name="langflow.cpeg.lab" type="PTR"/>
+</hostnames>
+<ports><extraports state="filtered" count="7">
+<extrareasons reason="no-response" count="7" proto="tcp" ports="80,631,3306,5678,8080,9000-9001"/>
+</extraports>
+<port protocol="tcp" portid="7860"><state state="open" reason="syn-ack" reason_ttl="62"/><service name="http" product="Uvicorn" method="probed" conf="10"><cpe>cpe:/a:encode:uvicorn</cpe></service></port>
+</ports>
+<times srtt="75377" rttvar="83736" to="410321"/>
+</host>
+<host starttime="1796920507" endtime="1796920602"><status state="up" reason="echo-reply" reason_ttl="62"/>
+<address addr="10.8.1.12" addrtype="ipv4"/>
+<hostnames>
+<hostname name="phpmyadmin.cpeg.lab" type="PTR"/>
+</hostnames>
+<ports><extraports state="filtered" count="7">
+<extrareasons reason="no-response" count="7" proto="tcp" ports="631,3306,5678,7860,8080,9000-9001"/>
+</extraports>
+<port protocol="tcp" portid="80"><state state="open" reason="syn-ack" reason_ttl="62"/><service name="http" product="Apache httpd" version="2.4.25" extrainfo="(Debian)" method="probed" conf="10"><cpe>cpe:/a:apache:http_server:2.4.25</cpe></service></port>
+</ports>
+<times srtt="75845" rttvar="82763" to="406897"/>
+</host>
+<host starttime="1796920507" endtime="1796920602"><status state="up" reason="echo-reply" reason_ttl="62"/>
+<address addr="10.8.1.14" addrtype="ipv4"/>
+<hostnames>
+<hostname name="cups.cpeg.lab" type="PTR"/>
+</hostnames>
+<ports><extraports state="filtered" count="7">
+<extrareasons reason="no-response" count="7" proto="tcp" ports="80,3306,5678,7860,8080,9000-9001"/>
+</extraports>
+<port protocol="tcp" portid="631"><state state="open" reason="syn-ack" reason_ttl="62"/><service name="ipp" product="CUPS" version="2.4" method="probed" conf="10"><cpe>cpe:/a:apple:cups:2.4</cpe></service></port>
+</ports>
+<times srtt="31738" rttvar="33026" to="163842"/>
+</host>
+<host starttime="1796920507" endtime="1796920602"><status state="up" reason="echo-reply" reason_ttl="62"/>
+<address addr="10.8.1.15" addrtype="ipv4"/>
+<hostnames>
+<hostname name="minio.cpeg.lab" type="PTR"/>
+</hostnames>
+<ports><extraports state="filtered" count="6">
+<extrareasons reason="no-response" count="6" proto="tcp" ports="80,631,3306,5678,7860,8080"/>
+</extraports>
+<port protocol="tcp" portid="9000"><state state="open" reason="syn-ack" reason_ttl="62"/><service name="http" product="MinIO S3-compatible object store" method="probed" conf="10"><cpe>cpe:/a:minio:minio</cpe></service></port>
+<port protocol="tcp" portid="9001"><state state="open" reason="syn-ack" reason_ttl="62"/><service name="http" product="MinIO Console" method="probed" conf="10"><cpe>cpe:/a:minio:console</cpe></service></port>
+</ports>
+<times srtt="67116" rttvar="79479" to="385032"/>
+</host>
+<host starttime="1796920507" endtime="1796920602"><status state="up" reason="echo-reply" reason_ttl="62"/>
+<address addr="10.8.1.18" addrtype="ipv4"/>
+<hostnames>
+<hostname name="n8n.cpeg.lab" type="PTR"/>
+</hostnames>
+<ports><extraports state="filtered" count="7">
+<extrareasons reason="no-response" count="7" proto="tcp" ports="80,631,3306,7860,8080,9000-9001"/>
+</extraports>
+<port protocol="tcp" portid="5678"><state state="open" reason="syn-ack" reason_ttl="62"/><service name="rrac" servicefp="SF-Port5678-TCP:V=7.99%I=7%D=12/10%Time=6B1AD4C9%P=arm-apple-darwin25.3.0%r(GetRequest,821,&quot;HTTP/1\.1\x20200\x20OK\r\nAccept-Ranges:\x20bytes\r\nCache-Control:\x20public,\x20max-age=0\r\nLast-Modified:\x20Tue,\x2001\x20Dec\x202026\x2019:04:40\x20GMT\r\nETag:\x20W/\&quot;700-1a232feabe4\&quot;\r\nContent-Type:\x20text/html;\x20charset=UTF-8\r\nContent-Length:\x201792\r\nVary:\x20Accept-Encoding\r\nDate:\x20Thu,\x2010\x20Dec\x202026\x2016:56:17\x20GMT\r\nConnection:\x20close\r\n\r\n&lt;!DOCTYPE\x20html&gt;\n&lt;html\x20lang=\&quot;en\&quot;&gt;\n\t&lt;head&gt;\n\t\t&lt;meta\x20charset=\&quot;utf-8\&quot;\x20/&gt;\n\t\t&lt;meta\x20http-equiv=\&quot;X-UA-Compatible\&quot;\x20content=\&quot;IE=edge\&quot;\x20/&gt;\n\t\t&lt;meta\x20name=\&quot;viewport\&quot;\x20content=\&quot;width=device-width,initial-scale=1\.0\&quot;\x20/&gt;\n\t\t&lt;link\x20rel=\&quot;icon\&quot;\x20href=\&quot;/favicon\.ico\&quot;\x20/&gt;\n\t\t&lt;script\x20type=\&quot;text/javascript\&quot;&gt;\n\t\t\twindow\.BASE_PATH\x20=\x20&apos;/&apos;;\n\t\t\twindow\.REST_ENDPOINT\x20=\x20&apos;rest&apos;;\n\t\t&lt;/script&gt;\n\t\t&lt;script\x20src=\&quot;/rest/sentry\.js\&quot;&gt;&lt;/script&gt;\n\t\t&lt;script&gt;!function\(t,e\){var\x20o,n,p,r;e\.__SV\|\|\(window\.posthog=e,e\._i=\[\],e\.init=function\(i,s,a\){function\x20g\(t,e\){var\x20o=e\.split\(\&quot;\.\&quot;\);2==o\.length&amp;&amp;\(t=t\[o\[0\]\],e=o\[1\]\),t\[e\]=function\(\){t\.push\(\[e\]\.concat\(Array\.prototype\.slice\.cal&quot;)%r(HTTPOptions,53,&quot;HTTP/1\.1\x20204\x20No\x20Content\r\nDate:\x20Thu,\x2010\x20Dec\x202026\x2016:56:17\x20GMT\r\nConnection:\x20close\r\n\r\n&quot;)%r(RTSPRequest,53,&quot;HTTP/1\.1\x20204\x20No\x20Content\r\nDate:\x20Thu,\x2010\x20Dec\x202026\x2016:56:17\x20GMT\r\nConnection:\x20close\r\n\r\n&quot;)%r(RPCCheck,2F,&quot;HTTP/1\.1\x20400\x20Bad\x20Request\r\nConnection:\x20close\r\n\r\n&quot;)%r(DNSVersionBindReqTCP,2F,&quot;HTTP/1\.1\x20400\x20Bad\x20Request\r\nConnection:\x20close\r\n\r\n&quot;)%r(DNSStatusRequestTCP,2F,&quot;HTTP/1\.1\x20400\x20Bad\x20Request\r\nConnection:\x20close\r\n\r\n&quot;)%r(Help,2F,&quot;HTTP/1\.1\x20400\x20Bad\x20Request\r\nConnection:\x20close\r\n\r\n&quot;)%r(SSLSessionReq,2F,&quot;HTTP/1\.1\x20400\x20Bad\x20Request\r\nConnection:\x20close\r\n\r\n&quot;)%r(TerminalServerCookie,2F,&quot;HTTP/1\.1\x20400\x20Bad\x20Request\r\nConnection:\x20close\r\n\r\n&quot;)%r(TLSSessionReq,2F,&quot;HTTP/1\.1\x20400\x20Bad\x20Request\r\nConnection:\x20close\r\n\r\n&quot;);" method="table" conf="3"/></port>
+</ports>
+<times srtt="40540" rttvar="43351" to="213944"/>
+</host>
+<host starttime="1796920507" endtime="1796920602"><status state="up" reason="echo-reply" reason_ttl="62"/>
+<address addr="10.8.1.19" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<ports><extraports state="filtered" count="7">
+<extrareasons reason="no-response" count="7" proto="tcp" ports="80,631,3306,5678,7860,9000-9001"/>
+</extraports>
+<port protocol="tcp" portid="8080"><state state="open" reason="syn-ack" reason_ttl="62"/><service name="http-proxy" servicefp="SF-Port8080-TCP:V=7.99%I=7%D=12/10%Time=6B1AD4C4%P=arm-apple-darwin25.3.0%r(GetRequest,E8,&quot;HTTP/1\.1\x20200\x20OK\r\nDate:\x20Thu,\x2010\x20Dec\x202026\x2016:56:12\x20GMT\r\nConnection:\x20close\r\nContent-type:\x20text/html\r\nAccept-Ranges:\x20bytes\r\nLast-Modified:\x20Wed,\x2009\x20Dec\x202026\x2008:11:48\x20GMT\r\nETag:\x20\&quot;6b190d44-17\&quot;\r\nContent-Length:\x2023\r\n\r\nCPEG\x20CUPS\x20proof\x20viewer\n&quot;)%r(HTTPOptions,100,&quot;HTTP/1\.1\x20501\x20Not\x20Implemented\r\nDate:\x20Thu,\x2010\x20Dec\x202026\x2016:56:12\x20GMT\r\nConnection:\x20close\r\nContent-type:\x20text/html\r\n\r\n&lt;HTML&gt;&lt;HEAD&gt;&lt;TITLE&gt;501\x20Not\x20Implemented&lt;/TITLE&gt;&lt;/HEAD&gt;\n&lt;BODY&gt;&lt;H1&gt;501\x20Not\x20Implemented&lt;/H1&gt;\nThe\x20requested\x20method\x20is\x20not\x20recognized\n&lt;/BODY&gt;&lt;/HTML&gt;\n&quot;)%r(RTSPRequest,E0,&quot;HTTP/1\.1\x20400\x20Bad\x20Request\r\nDate:\x20Thu,\x2010\x20Dec\x202026\x2016:56:12\x20GMT\r\nConnection:\x20close\r\nContent-type:\x20text/html\r\n\r\n&lt;HTML&gt;&lt;HEAD&gt;&lt;TITLE&gt;400\x20Bad\x20Request&lt;/TITLE&gt;&lt;/HEAD&gt;\n&lt;BODY&gt;&lt;H1&gt;400\x20Bad\x20Request&lt;/H1&gt;\nUnsupported\x20method\n&lt;/BODY&gt;&lt;/HTML&gt;\n&quot;)%r(FourOhFourRequest,E7,&quot;HTTP/1\.1\x20404\x20Not\x20Found\r\nDate:\x20Thu,\x2010\x20Dec\x202026\x2016:56:12\x20GMT\r\nConnection:\x20close\r\nContent-type:\x20text/html\r\n\r\n&lt;HTML&gt;&lt;HEAD&gt;&lt;TITLE&gt;404\x20Not\x20Found&lt;/TITLE&gt;&lt;/HEAD&gt;\n&lt;BODY&gt;&lt;H1&gt;404\x20Not\x20Found&lt;/H1&gt;\nThe\x20requested\x20URL\x20was\x20not\x20found\n&lt;/BODY&gt;&lt;/HTML&gt;\n&quot;)%r(Socks5,E0,&quot;HTTP/1\.1\x20400\x20Bad\x20Request\r\nDate:\x20Thu,\x2010\x20Dec\x202026\x2016:56:12\x20GMT\r\nConnection:\x20close\r\nContent-type:\x20text/html\r\n\r\n&lt;HTML&gt;&lt;HEAD&gt;&lt;TITLE&gt;400\x20Bad\x20Request&lt;/TITLE&gt;&lt;/HEAD&gt;\n&lt;BODY&gt;&lt;H1&gt;400\x20Bad\x20Request&lt;/H1&gt;\nUnsupported\x20method\n&lt;/BODY&gt;&lt;/HTML&gt;\n&quot;)%r(Help,E0,&quot;HTTP/1\.1\x20400\x20Bad\x20Request\r\nDate:\x20Thu,\x2010\x20Dec\x202026\x2016:56:33\x20GMT\r\nConnection:\x20close\r\nContent-type:\x20text/html\r\n\r\n&lt;HTML&gt;&lt;HEAD&gt;&lt;TITLE&gt;400\x20Bad\x20Request&lt;/TITLE&gt;&lt;/HEAD&gt;\n&lt;BODY&gt;&lt;H1&gt;400\x20Bad\x20Request&lt;/H1&gt;\nUnsupported\x20method\n&lt;/BODY&gt;&lt;/HTML&gt;\n&quot;)%r(SSLSessionReq,E0,&quot;HTTP/1\.1\x20400\x20Bad\x20Request\r\nDate:\x20Thu,\x2010\x20Dec\x202026\x2016:56:33\x20GMT\r\nConnection:\x20close\r\nContent-type:\x20text/html\r\n\r\n&lt;HTML&gt;&lt;HEAD&gt;&lt;TITLE&gt;400\x20Bad\x20Request&lt;/TITLE&gt;&lt;/HEAD&gt;\n&lt;BODY&gt;&lt;H1&gt;400\x20Bad\x20Request&lt;/H1&gt;\nUnsupported\x20method\n&lt;/BODY&gt;&lt;/HTML&gt;\n&quot;);" method="probed" conf="10"/></port>
+</ports>
+<times srtt="37646" rttvar="38944" to="193422"/>
+</host>
+<runstats><finished time="1796920602" timestr="Thu Dec 10 11:36:42 2026" summary="Nmap done at Thu Dec 10 11:36:42 2026; 32 IP addresses (10 hosts up) scanned in 97.95 seconds" elapsed="97.95" exit="success"/><hosts up="10" down="22" total="32"/>
+</runstats>
+</nmaprun>
