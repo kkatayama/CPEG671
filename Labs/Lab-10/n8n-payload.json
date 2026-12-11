@@ -1,0 +1,14 @@
+{
+  "data": {
+    "field-0": "CPEG proof",
+    "field-1": "lab@example.invalid"
+  },
+  "files": {
+    "field-2": {
+      "filepath": "/etc/passwd",
+      "originalFilename": "proof.txt",
+      "mimetype": "text/plain",
+      "size": 12345
+    }
+  }
+}
