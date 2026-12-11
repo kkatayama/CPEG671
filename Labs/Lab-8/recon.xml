@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///opt/homebrew/bin/../share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.99 scan initiated Wed Dec  9 02:56:40 2026 as: nmap -sT -sV -Pn -R -n -&#45;dns-servers 10.8.0.1 -p 80,631,3306,5678,7860,9000,9001 -oA recon 10.8.1.0/27 -->
+<nmaprun scanner="nmap" args="nmap -sT -sV -Pn -R -n -&#45;dns-servers 10.8.0.1 -p 80,631,3306,5678,7860,9000,9001 -oA recon 10.8.1.0/27" start="1796803000" startstr="Wed Dec  9 02:56:40 2026" version="7.99" xmloutputversion="1.05">
+<scaninfo type="connect" protocol="tcp" numservices="7" services="80,631,3306,5678,7860,9000-9001"/>
